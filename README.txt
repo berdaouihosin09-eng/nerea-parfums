@@ -24,3 +24,6 @@ NOTES
 - The brand and products are fictional concepts for a university project.
 - No real checkout, payment, inventory, customer database, analytics tracking or messaging integration is implemented.
 - Marketing examples and KPIs are educational; connect real analytics and advertising accounts before treating them as measured results.
+
+ملف صورة حملة التسويق عبر المؤثرين: nerea-assets/influencer-campaign.webp
+يجب الحفاظ على مجلد nerea-assets عند رفع الموقع إلى GitHub حتى تظهر الصورة.
