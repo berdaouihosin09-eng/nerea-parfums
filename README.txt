@@ -1,23 +1,26 @@
-NÉRÉA PARFUMS — صفحات تطبيقات التسويق الرقمي
+NÉRÉA PARFUMS — WEBSITE PACKAGE
 
-الملفات:
-- marketing.html : صفحة تطبيقات التسويق الرقمي
-- marketing.css  : التصميم المتجاوب الأسود والذهبي
-- marketing.js   : التفاعل، تفاصيل التطبيقات، التصفية، والتبديل عربي/فرنسي
+FILES
+- index.html       Home page
+- marketing.html   Digital marketing applications page
+- marketing.css    Responsive visual system and layout
+- marketing.js     Language switch, filters, detail modals, mobile navigation, reveal effects
 
-طريقة التركيب:
-1) فك ضغط الملف.
-2) ارفع الملفات الثلاثة إلى نفس مجلد index.html الرئيسي في مشروعك.
-3) افتح marketing.html للتأكد من الصفحة.
-4) أضف رابطاً إلى الصفحة في قائمة موقعك الحالية:
-   <a href="marketing.html">التسويق الرقمي</a>
-   أو بالفرنسية:
-   <a href="marketing.html">Marketing digital</a>
+RUN LOCALLY
+1. Keep all four files in the same folder.
+2. Open index.html in a modern browser.
+3. Use the navigation to open marketing.html.
 
-مهم:
-- لا تستبدل index.html أو ملف CSS/JS الحاليين.
-- هذه صفحة مستقلة لتقليل احتمال تعارضها مع تصميم المتجر الحالي.
-- زر العودة للرئيسية يشير إلى index.html. إذا كان اسم صفحة الرئيسية مختلفاً، عدّل الرابط.
-- الأمثلة والأهداف الواردة تعليمية وافتراضية. لا تمثل نتائج فعلية.
-- رابط واتساب غير مفعّل برقم؛ أضف رقم العمل الرسمي لاحقاً إذا رغبت.
-- الخطوط الخارجية تُحمّل من Google Fonts عند توفر الإنترنت، مع خطوط بديلة.
+PUBLISH WITH GITHUB PAGES
+1. Sign in to GitHub and create a new public repository (for example: nerea-parfums).
+2. Upload the four website files to the repository root (not inside another folder).
+3. Open Settings > Pages.
+4. Under Build and deployment, choose Deploy from a branch.
+5. Select branch main and folder /(root), then Save.
+6. Wait for the deployment URL to appear in Settings > Pages.
+
+NOTES
+- Google Fonts are loaded from the internet. If offline, fallback fonts are used.
+- The brand and products are fictional concepts for a university project.
+- No real checkout, payment, inventory, customer database, analytics tracking or messaging integration is implemented.
+- Marketing examples and KPIs are educational; connect real analytics and advertising accounts before treating them as measured results.

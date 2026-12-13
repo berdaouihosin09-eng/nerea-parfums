@@ -1,123 +1,20 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NÉRÉA PARFUMS — اكتشف عطرك وهويتك. عطور مختارة بطابع فاخر.">
-  <meta name="theme-color" content="#11100f">
-  <title>NÉRÉA PARFUMS | Your Scent. Your Identity.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NÉRÉA PARFUMS — هوية عطرية تلتقي فيها الحواس بالحكاية.">
+  <meta name="theme-color" content="#f7f4ee"><title>NÉRÉA PARFUMS | الصفحة الرئيسية</title>
+  <link rel="stylesheet" href="marketing.css"><script src="marketing.js" defer></script>
+  <style>
+    .home-hero{min-height:650px}.home-hero .hero-content{max-width:650px}.home-hero .hero-orb{width:min(390px,100%)}.home-label{display:inline-block;border:1px solid #c7b18b;padding:5px 12px;color:#8b7048;font-size:11px;letter-spacing:2px;margin-bottom:18px}.shop-intro{text-align:center}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}.product-card{background:#fffdf8;border:1px solid #e9e2d6;padding:15px;transition:.3s}.product-card:hover{transform:translateY(-5px);box-shadow:0 18px 55px #342a1812}.product-visual{height:250px;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#fff9ed,#d9c8a8);position:relative;overflow:hidden}.bottle{width:92px;height:145px;border:2px solid #a58a60;border-radius:12px 12px 20px 20px;background:linear-gradient(90deg,#bca47d,#eadbbd 35%,#b69b6d);position:relative;box-shadow:15px 20px 25px #44351c20}.bottle:before{content:'';position:absolute;width:36px;height:25px;top:-27px;left:26px;background:#6f604a;border-radius:4px 4px 0 0}.bottle:after{content:'NÉRÉA';position:absolute;top:55px;left:0;right:0;text-align:center;font:11px var(--serif);letter-spacing:1px;color:#55432b}.product-card h3{font:500 21px var(--serif);margin:15px 0 3px}.product-card p{color:#77736b;font-size:13px;margin:0}.home-note{font-size:12px;color:#8b857b;margin-top:22px}.story-band{background:#eee6d8;padding:55px 24px;text-align:center}.story-band h2{font:500 36px var(--serif);margin:0 0 12px}.story-band p{max-width:650px;margin:auto;color:#70695e}.story-band .gold-button{margin-top:22px}
+    @media(max-width:700px){.home-hero{min-height:0}.product-grid{grid-template-columns:1fr}.product-visual{height:220px}.home-hero .hero-orb{width:220px}.story-band h2{font-size:29px}}
+  </style>
 </head>
 <body>
-  <div class="announcement" data-ar="توصيل تجريبي إلى جميع ولايات الجزائر · اكتشف مجموعتنا الجديدة" data-fr="Livraison démo dans toutes les wilayas · Découvrez notre collection">توصيل تجريبي إلى جميع ولايات الجزائر · اكتشف مجموعتنا الجديدة</div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Nerea home"><span class="brand-mark">N</span><span><b>NÉRÉA</b><small>PARFUMS</small></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
-    <nav id="mainNav">
-      <a href="#home" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
-      <a href="#collection" data-ar="العطور" data-fr="Collection">العطور</a>
-      <a href="#story" data-ar="قصتنا" data-fr="Notre histoire">قصتنا</a>
-      <a href="#journal" data-ar="دليل العطور" data-fr="Le journal">دليل العطور</a>
-      <a href="#lab" data-ar="المختبر التطبيقي" data-fr="Marketing Lab">المختبر التطبيقي</a>
-      <a href="#contact" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a>
-    </nav>
-    <div class="header-actions">
-      <button class="language-btn" id="langToggle">FR</button>
-      <button class="cart-btn" id="cartOpen" aria-label="السلة">السلة <span id="cartCount">0</span></button>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow" data-ar="فنّ الحضور يبدأ من أثر" data-fr="L'art de la présence commence par une empreinte">فنّ الحضور يبدأ من أثر</p>
-        <h1 data-ar="عطرك…<br>توقيعك الخاص." data-fr="Votre parfum.<br>Votre signature.">عطرك…<br>توقيعك الخاص.</h1>
-        <p class="hero-copy" data-ar="اكتشف مجموعة NÉRÉA، حيث تلتقي الأناقة بالغموض في تفاصيل تبقى في الذاكرة." data-fr="Découvrez NÉRÉA, où l'élégance rencontre le mystère dans des notes inoubliables.">اكتشف مجموعة NÉRÉA، حيث تلتقي الأناقة بالغموض في تفاصيل تبقى في الذاكرة.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="#collection" data-ar="اكتشف المجموعة" data-fr="Découvrir la collection">اكتشف المجموعة</a>
-          <a class="text-link" href="#story" data-ar="اكتشف حكايتنا ←" data-fr="Notre histoire ←">اكتشف حكايتنا ←</a>
-        </div>
-      </div>
-      <div class="hero-note"><span>01 / 03</span><i></i><span>NÉRÉA SIGNATURE COLLECTION</span></div>
-    </section>
-
-    <section class="intro section-wrap" id="story">
-      <div class="section-kicker">01 — THE BRAND</div>
-      <div class="intro-grid">
-        <div><p class="eyebrow" data-ar="هوية تُحسّ ولا تُشرح" data-fr="Une identité qui se ressent">هوية تُحسّ ولا تُشرح</p><h2 data-ar="ليست مجرد رائحة.<br><em>إنها انطباع.</em>" data-fr="Plus qu'un parfum.<br><em>Une impression.</em>">ليست مجرد رائحة.<br><em>إنها انطباع.</em></h2></div>
-        <div><p data-ar="NÉRÉA علامة عطور افتراضية صُممت لهذا المشروع التطبيقي. نؤمن أن الرائحة تفصيل شخصي يرافق الذكريات ويعبّر عن الشخصية دون كلمات." data-fr="NÉRÉA est une marque de parfums fictive créée pour ce projet pratique. Nous croyons qu'un parfum accompagne les souvenirs et exprime la personnalité sans mots.">NÉRÉA علامة عطور افتراضية صُممت لهذا المشروع التطبيقي. نؤمن أن الرائحة تفصيل شخصي يرافق الذكريات ويعبّر عن الشخصية دون كلمات.</p><p class="muted" data-ar="رؤيتنا: تقديم تجربة عطرية راقية، بهوية معاصرة موجهة إلى الجمهور الجزائري." data-fr="Notre vision : proposer une expérience parfumée raffinée, avec une identité contemporaine destinée au public algérien.">رؤيتنا: تقديم تجربة عطرية راقية، بهوية معاصرة موجهة إلى الجمهور الجزائري.</p></div>
-      </div>
-    </section>
-
-    <section class="collection section-wrap" id="collection">
-      <div class="section-heading"><div><div class="section-kicker">02 — THE COLLECTION</div><h2 data-ar="تعرّف على <em>توقيعك</em>" data-fr="Trouvez votre <em>signature</em>">تعرّف على <em>توقيعك</em></h2></div><p data-ar="ثلاث شخصيات، وثلاث حكايات عطرية." data-fr="Trois caractères, trois histoires olfactives.">ثلاث شخصيات، وثلاث حكايات عطرية.</p></div>
-      <div class="product-grid">
-        <article class="product-card">
-          <div class="product-image noir"><span class="product-tag">01 / INTENSE</span><div class="bottle"><span>NÉRÉA<small>NOIR</small></span></div></div>
-          <div class="product-info"><div><h3>NÉRÉA NOIR</h3><p data-ar="خشبي · عنبري · جريء" data-fr="Boisé · Ambré · Audacieux">خشبي · عنبري · جريء</p></div><strong>4,500 <small>دج</small></strong></div>
-          <button class="add-btn" data-product="noir" data-ar="أضف إلى السلة +" data-fr="Ajouter au panier +">أضف إلى السلة +</button>
-        </article>
-        <article class="product-card">
-          <div class="product-image bloom"><span class="product-tag">02 / FLORAL</span><div class="bottle"><span>NÉRÉA<small>BLOOM</small></span></div></div>
-          <div class="product-info"><div><h3>NÉRÉA BLOOM</h3><p data-ar="زهري · فاكهي · ناعم" data-fr="Floral · Fruité · Délicat">زهري · فاكهي · ناعم</p></div><strong>4,200 <small>دج</small></strong></div>
-          <button class="add-btn" data-product="bloom" data-ar="أضف إلى السلة +" data-fr="Ajouter au panier +">أضف إلى السلة +</button>
-        </article>
-        <article class="product-card">
-          <div class="product-image oud"><span class="product-tag">03 / HERITAGE</span><div class="bottle"><span>NÉRÉA<small>OUD</small></span></div></div>
-          <div class="product-info"><div><h3>NÉRÉA OUD</h3><p data-ar="عود · توابل · عنبر" data-fr="Oud · Épicé · Ambré">عود · توابل · عنبر</p></div><strong>5,000 <small>دج</small></strong></div>
-          <button class="add-btn" data-product="oud" data-ar="أضف إلى السلة +" data-fr="Ajouter au panier +">أضف إلى السلة +</button>
-        </article>
-      </div>
-      <p class="disclaimer" data-ar="* المنتجات والأسعار افتراضية لأغراض المشروع الجامعي." data-fr="* Produits et prix fictifs, à des fins pédagogiques.">* المنتجات والأسعار افتراضية لأغراض المشروع الجامعي.</p>
-    </section>
-
-    <section class="feature">
-      <div class="feature-image"></div><div class="feature-content"><div class="section-kicker">03 — THE EXPERIENCE</div><p class="eyebrow" data-ar="تفاصيل تصنع الفرق" data-fr="Le détail fait la différence">تفاصيل تصنع الفرق</p><h2 data-ar="اترك أثراً<br><em>لا يُنسى.</em>" data-fr="Laissez une trace<br><em>inoubliable.</em>">اترك أثراً<br><em>لا يُنسى.</em></h2><p data-ar="من أول رشة إلى آخر انطباع، صُممت تجربة NÉRÉA لتكون جزءاً من لحظاتك." data-fr="De la première vaporisation à la dernière impression, l'expérience NÉRÉA accompagne vos moments.">من أول رشة إلى آخر انطباع، صُممت تجربة NÉRÉA لتكون جزءاً من لحظاتك.</p><a href="#collection" class="text-link" data-ar="اختر عطرك ←" data-fr="Choisir votre parfum ←">اختر عطرك ←</a></div>
-    </section>
-
-    <section class="journal section-wrap" id="journal">
-      <div class="section-heading"><div><div class="section-kicker">04 — THE JOURNAL</div><h2 data-ar="دليل <em>العطور</em>" data-fr="Le guide des <em>parfums</em>">دليل <em>العطور</em></h2></div><p data-ar="محتوى يساعدك على اكتشاف عالم الروائح." data-fr="Des conseils pour explorer l'univers des fragrances.">محتوى يساعدك على اكتشاف عالم الروائح.</p></div>
-      <div class="journal-grid">
-        <article><div class="journal-art art-one">NOTES<br>OF OUD</div><span>GUIDE / 01</span><h3 data-ar="كيف تختار العطر المناسب لشخصيتك؟" data-fr="Comment choisir un parfum qui vous ressemble ?">كيف تختار العطر المناسب لشخصيتك؟</h3><p data-ar="تعرّف على العائلات العطرية واكتشف النوتات التي تعبّر عنك." data-fr="Découvrez les familles olfactives et les notes qui vous correspondent.">تعرّف على العائلات العطرية واكتشف النوتات التي تعبّر عنك.</p></article>
-        <article><div class="journal-art art-two">EAU DE<br>PARFUM</div><span>GUIDE / 02</span><h3 data-ar="ما الفرق بين EDP و EDT؟" data-fr="Quelle différence entre EDP et EDT ?">ما الفرق بين EDP و EDT؟</h3><p data-ar="دليل مبسّط لفهم تركيز العطر واختيار ما يناسبك." data-fr="Un guide simple pour comprendre les concentrations.">دليل مبسّط لفهم تركيز العطر واختيار ما يناسبك.</p></article>
-        <article><div class="journal-art art-three">SCENT<br>RITUAL</div><span>GUIDE / 03</span><h3 data-ar="نصائح للحفاظ على عطرك" data-fr="Comment préserver votre parfum">نصائح للحفاظ على عطرك</h3><p data-ar="خطوات بسيطة لتخزين العطر واستخدامه بطريقة أفضل." data-fr="Quelques gestes simples pour conserver votre fragrance.">خطوات بسيطة لتخزين العطر واستخدامه بطريقة أفضل.</p></article>
-      </div>
-    </section>
-
-    <section class="lab section-wrap" id="lab">
-      <div class="section-kicker">05 — DIGITAL MARKETING LAB</div>
-      <div class="section-heading"><div><h2 data-ar="من الفكرة إلى <em>التطبيق</em>" data-fr="De l'idée à <em>l'action</em>">من الفكرة إلى <em>التطبيق</em></h2></div><p data-ar="مساحة توثّق التطبيقات التسويقية المنفذة ضمن المشروع الجامعي." data-fr="Un espace qui documente les applications marketing du projet universitaire.">مساحة توثّق التطبيقات التسويقية المنفذة ضمن المشروع الجامعي.</p></div>
-      <div class="lab-grid">
-        <a class="lab-card" href="#seo"><span>01</span><b>SEO</b><small data-ar="الكلمات المفتاحية وتحسين الصفحات" data-fr="Mots-clés et optimisation des pages">الكلمات المفتاحية وتحسين الصفحات</small></a>
-        <a class="lab-card" href="#social"><span>02</span><b>Social Media</b><small data-ar="خطة المحتوى وإدارة المنصات" data-fr="Calendrier et gestion des réseaux">خطة المحتوى وإدارة المنصات</small></a>
-        <a class="lab-card" href="#ads"><span>03</span><b>Paid Ads</b><small data-ar="تصميم حملة إعلانية تجريبية" data-fr="Conception d'une campagne démo">تصميم حملة إعلانية تجريبية</small></a>
-        <a class="lab-card" href="#email"><span>04</span><b>Email</b><small data-ar="رسالة ترحيبية وترويجية" data-fr="E-mails de bienvenue et promotion">رسالة ترحيبية وترويجية</small></a>
-        <a class="lab-card" href="#analytics"><span>05</span><b>Analytics</b><small data-ar="مؤشرات الأداء وقراءة النتائج" data-fr="Indicateurs et analyse des résultats">مؤشرات الأداء وقراءة النتائج</small></a>
-        <a class="lab-card" href="#influencer"><span>06</span><b>Influencer</b><small data-ar="تصور حملة مع صانع محتوى" data-fr="Concept de campagne influenceur">تصور حملة مع صانع محتوى</small></a>
-      </div>
-      <div class="demo-panels">
-        <article class="demo-panel" id="seo"><span class="panel-label">APPLICATION 01 / SEO</span><h3 data-ar="تحسين صفحة المنتج لمحركات البحث" data-fr="Optimisation SEO d'une fiche produit">تحسين صفحة المنتج لمحركات البحث</h3><div class="seo-demo"><label data-ar="الكلمة المفتاحية المستهدفة" data-fr="Mot-clé cible">الكلمة المفتاحية المستهدفة</label><strong data-ar="عطر رجالي في الجزائر" data-fr="Parfum homme en Algérie">عطر رجالي في الجزائر</strong><label>SEO Title</label><strong>NÉRÉA NOIR | عطر رجالي خشبي وعنبر</strong><label>Meta Description</label><p data-ar="اكتشف NÉRÉA NOIR، عطر رجالي بطابع خشبي وعنبر. تعرّف على تفاصيل الرائحة ومميزات المنتج." data-fr="Découvrez NÉRÉA NOIR, un parfum boisé et ambré. Explorez ses notes et ses caractéristiques.">اكتشف NÉRÉA NOIR، عطر رجالي بطابع خشبي وعنبر. تعرّف على تفاصيل الرائحة ومميزات المنتج.</p></div><p class="demo-note" data-ar="تطبيق توضيحي: يلزم اختبار الصفحة ونشرها وفهرستها قبل الادعاء بظهورها في نتائج البحث." data-fr="Démo : la page doit être publiée et indexée avant toute affirmation de visibilité.">تطبيق توضيحي: يلزم اختبار الصفحة ونشرها وفهرستها قبل الادعاء بظهورها في نتائج البحث.</p></article>
-        <article class="demo-panel" id="social"><span class="panel-label">APPLICATION 02 / CONTENT</span><h3 data-ar="تقويم محتوى أسبوعي" data-fr="Calendrier éditorial hebdomadaire">تقويم محتوى أسبوعي</h3><div class="table-scroll"><table><tr><th data-ar="اليوم" data-fr="Jour">اليوم</th><th data-ar="الصيغة" data-fr="Format">الصيغة</th><th data-ar="الفكرة" data-fr="Idée">الفكرة</th></tr><tr><td>الأحد</td><td>Post</td><td>تقديم NÉRÉA NOIR</td></tr><tr><td>الثلاثاء</td><td>Reel</td><td>اختيار العطر المناسب</td></tr><tr><td>الخميس</td><td>Story</td><td>استطلاع: أي نوتة تفضل؟</td></tr><tr><td>الجمعة</td><td>Carousel</td><td>دليل العائلات العطرية</td></tr></table></div></article>
-        <article class="demo-panel" id="ads"><span class="panel-label">APPLICATION 03 / PAID ADVERTISING</span><h3 data-ar="مخطط حملة إعلانية افتراضية" data-fr="Plan d'une campagne publicitaire fictive">مخطط حملة إعلانية افتراضية</h3><div class="metrics"><div><small data-ar="الميزانية" data-fr="Budget">الميزانية</small><b>15,000 DZD</b></div><div><small data-ar="المدة" data-fr="Durée">المدة</small><b>10 Days</b></div><div><small data-ar="الهدف" data-fr="Objectif">الهدف</small><b data-ar="زيارات الموقع" data-fr="Trafic web">زيارات الموقع</b></div></div><p data-ar="الجمهور المقترح: المهتمون بالعطور والجمال في الجزائر، مع اختبار أكثر من تصميم إعلاني. هذه خطة محاكاة وليست حملة منشورة." data-fr="Audience proposée : personnes intéressées par les parfums et la beauté en Algérie. Plan fictif, campagne non publiée.">الجمهور المقترح: المهتمون بالعطور والجمال في الجزائر، مع اختبار أكثر من تصميم إعلاني. هذه خطة محاكاة وليست حملة منشورة.</p></article>
-        <article class="demo-panel" id="email"><span class="panel-label">APPLICATION 04 / EMAIL MARKETING</span><h3 data-ar="نموذج رسالة ترحيبية" data-fr="Exemple d'e-mail de bienvenue">نموذج رسالة ترحيبية</h3><div class="email-demo"><div class="email-top">NÉRÉA PARFUMS</div><h4 data-ar="مرحباً بك في عالم NÉRÉA" data-fr="Bienvenue dans l'univers NÉRÉA">مرحباً بك في عالم NÉRÉA</h4><p data-ar="يسعدنا انضمامك. اكتشف مجموعتنا وتعرّف على العطر الذي يعبّر عنك." data-fr="Ravis de vous accueillir. Découvrez notre collection et trouvez votre signature olfactive.">يسعدنا انضمامك. اكتشف مجموعتنا وتعرّف على العطر الذي يعبّر عنك.</p><span class="email-cta">DISCOVER THE COLLECTION</span></div></article>
-        <article class="demo-panel" id="analytics"><span class="panel-label">APPLICATION 05 / ANALYTICS</span><h3 data-ar="لوحة مؤشرات تجريبية" data-fr="Tableau de bord fictif">لوحة مؤشرات تجريبية</h3><div class="metrics"><div><small>Visitors</small><b>2,450</b></div><div><small>Social Reach</small><b>18,600</b></div><div><small>Orders</small><b>85</b></div></div><p class="demo-note" data-ar="الأرقام افتراضية لشرح طريقة قراءة مؤشرات الأداء، وليست نتائج فعلية." data-fr="Chiffres fictifs pour illustrer la lecture des KPI, pas des résultats réels.">الأرقام افتراضية لشرح طريقة قراءة مؤشرات الأداء، وليست نتائج فعلية.</p></article>
-        <article class="demo-panel" id="influencer"><span class="panel-label">APPLICATION 06 / INFLUENCER MARKETING</span><h3 data-ar="تصور حملة مع مؤثر" data-fr="Concept de campagne influenceur">تصور حملة مع مؤثر</h3><p data-ar="الفكرة: إرسال عينة افتراضية إلى صانع محتوى جزائري متخصص في أسلوب الحياة، لإنتاج فيديو تجربة unboxing ومراجعة للرائحة. يتم قياس النقرات باستخدام رابط UTM ورمز ترويجي." data-fr="Idée : envoyer un échantillon fictif à un créateur algérien lifestyle pour une vidéo unboxing et un avis. Mesure via lien UTM et code promo.">الفكرة: إرسال عينة افتراضية إلى صانع محتوى جزائري متخصص في أسلوب الحياة، لإنتاج فيديو تجربة unboxing ومراجعة للرائحة. يتم قياس النقرات باستخدام رابط UTM ورمز ترويجي.</p></article>
-      </div>
-    </section>
-
-    <section class="newsletter section-wrap" id="contact">
-      <div class="newsletter-inner"><div><div class="section-kicker">06 — STAY CONNECTED</div><h2 data-ar="اكتشف عالماً من <em>الروائح</em>" data-fr="Entrez dans l'univers des <em>fragrances</em>">اكتشف عالماً من <em>الروائح</em></h2><p data-ar="اشترك لتصلك أخبار المجموعة والعروض." data-fr="Inscrivez-vous pour recevoir nos nouveautés et offres.">اشترك لتصلك أخبار المجموعة والعروض.</p></div><form id="newsletterForm"><label class="sr-only" for="emailInput">Email</label><input id="emailInput" type="email" placeholder="Votre adresse e-mail" required><button class="btn btn-gold" type="submit" data-ar="اشتراك" data-fr="S'inscrire">اشتراك</button><small id="formMessage" aria-live="polite"></small></form></div>
-    </section>
-  </main>
-
-  <footer><a class="brand" href="#home"><span class="brand-mark">N</span><span><b>NÉRÉA</b><small>PARFUMS</small></span></a><p data-ar="علامة افتراضية أُنشئت لأغراض تعليمية ضمن مشروع التسويق الرقمي." data-fr="Marque fictive créée à des fins pédagogiques dans le cadre d'un projet de marketing digital.">علامة افتراضية أُنشئت لأغراض تعليمية ضمن مشروع التسويق الرقمي.</p><span>© 2026 NÉRÉA PARFUMS</span></footer>
-
-  <div class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="cart-backdrop" id="cartBackdrop"></div><div class="cart-content"><div class="cart-head"><h3 data-ar="سلة التسوق" data-fr="Votre panier">سلة التسوق</h3><button id="cartClose" aria-label="إغلاق">×</button></div><div id="cartItems" class="cart-items"><p class="muted" data-ar="سلتك فارغة حالياً." data-fr="Votre panier est vide.">سلتك فارغة حالياً.</p></div><div class="cart-total"><span data-ar="المجموع" data-fr="Total">المجموع</span><b id="cartTotal">0 دج</b></div><button class="btn btn-gold checkout" id="checkoutBtn" data-ar="متابعة الطلب (تجريبي)" data-fr="Commander (démo)">متابعة الطلب (تجريبي)</button><small class="demo-note" data-ar="لا تتم معالجة أي مدفوعات؛ هذه تجربة واجهة فقط." data-fr="Aucun paiement n'est traité ; démonstration uniquement.">لا تتم معالجة أي مدفوعات؛ هذه تجربة واجهة فقط.</small></div></div>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="site-header"><a class="brand" href="index.html" aria-label="NÉRÉA PARFUMS"><span class="brand-mark">N</span><span>NÉRÉA <small>PARFUMS</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-label="فتح القائمة">☰</button><nav class="main-nav" aria-label="القائمة الرئيسية"><a class="active" href="index.html" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a><a href="#shop" data-ar="المتجر" data-fr="Collection">المتجر</a><a href="marketing.html" data-ar="التسويق الرقمي" data-fr="Marketing digital">التسويق الرقمي</a></nav><button class="lang-toggle" id="langToggle" type="button">Français</button></header>
+<main>
+<section class="hero home-hero"><div class="hero-content"><span class="home-label" data-ar="أناقة تترك أثراً" data-fr="L’ÉLÉGANCE QUI LAISSE UNE TRACE">أناقة تترك أثراً</span><p class="eyebrow" data-ar="اكتشف عالم NÉRÉA" data-fr="DÉCOUVREZ L’UNIVERS NÉRÉA">اكتشف عالم NÉRÉA</p><h1 data-ar="لكل عطر حكاية… اكتب حكايتك." data-fr="Chaque parfum raconte une histoire. Écrivez la vôtre.">لكل عطر حكاية… اكتب حكايتك.</h1><p class="hero-copy" data-ar="NÉRÉA علامة عطور افتراضية تستلهم تفاصيلها من الذكريات واللحظات الهادئة. اكتشف تصورنا لعالم من الروائح والأناقة." data-fr="NÉRÉA est une marque de parfums fictive inspirée par les souvenirs et les instants précieux. Découvrez notre univers olfactif.">NÉRÉA علامة عطور افتراضية تستلهم تفاصيلها من الذكريات واللحظات الهادئة. اكتشف تصورنا لعالم من الروائح والأناقة.</p><a class="gold-button" href="#shop" data-ar="اكتشف المجموعة" data-fr="Découvrir la collection">اكتشف المجموعة <span>←</span></a></div><div class="hero-orb" aria-hidden="true"><span>NÉRÉA</span><small>SCENT • STORY • STYLE</small></div></section>
+<section class="section-wrap shop-intro" id="shop"><p class="eyebrow" data-ar="تصور المجموعة" data-fr="LA COLLECTION">تصور المجموعة</p><h2 data-ar="روائح تعبّر عنك" data-fr="Des notes qui vous ressemblent">روائح تعبّر عنك</h2><p style="color:var(--muted)" data-ar="ثلاثة تصورات عطرية ضمن الهوية البصرية للمشروع." data-fr="Trois univers olfactifs imaginés pour l’identité de la marque.">ثلاثة تصورات عطرية ضمن الهوية البصرية للمشروع.</p><div class="product-grid"><article class="product-card"><div class="product-visual"><div class="bottle"></div></div><h3 data-ar="Éclat d’Or" data-fr="Éclat d’Or">Éclat d’Or</h3><p data-ar="نفحات دافئة — خشبي وعنبر" data-fr="Notes chaudes — boisées et ambrées">نفحات دافئة — خشبي وعنبر</p></article><article class="product-card"><div class="product-visual" style="background:radial-gradient(circle at 50% 35%,#fff,#d6d8c8)"><div class="bottle" style="background:linear-gradient(90deg,#8c9a82,#e1e4d5 40%,#8c9a82)"></div></div><h3 data-ar="Jardin Secret" data-fr="Jardin Secret">Jardin Secret</h3><p data-ar="نفحات ناعمة — زهور ومسك" data-fr="Notes délicates — florales et musquées">نفحات ناعمة — زهور ومسك</p></article><article class="product-card"><div class="product-visual" style="background:radial-gradient(circle at 50% 35%,#fff,#d9c9c0)"><div class="bottle" style="background:linear-gradient(90deg,#9e7771,#e5d1ca 40%,#9e7771)"></div></div><h3 data-ar="Rose de Minuit" data-fr="Rose de Minuit">Rose de Minuit</h3><p data-ar="نفحات غامضة — ورد وتوابل" data-fr="Notes mystérieuses — rose et épices">نفحات غامضة — ورد وتوابل</p></article></div><p class="home-note" data-ar="تنبيه: NÉRÉA PARFUMS علامة افتراضية ضمن مشروع جامعي؛ المنتجات المعروضة تصورات تصميمية وليست منتجات للبيع." data-fr="Note : NÉRÉA PARFUMS est une marque fictive créée dans le cadre d’un projet universitaire. Les produits sont conceptuels et non commercialisés.">تنبيه: NÉRÉA PARFUMS علامة افتراضية ضمن مشروع جامعي؛ المنتجات المعروضة تصورات تصميمية وليست منتجات للبيع.</p></section>
+<section class="story-band"><p class="eyebrow" data-ar="ما وراء الرائحة" data-fr="AU-DELÀ DU PARFUM">ما وراء الرائحة</p><h2 data-ar="علامة تُبنى بالتجربة والثقة" data-fr="Une marque construite sur l’expérience et la confiance">علامة تُبنى بالتجربة والثقة</h2><p data-ar="تعرف على الاستراتيجية الرقمية التي تساعد NÉRÉA على الوصول إلى جمهورها، وصناعة علاقة مستمرة معه، وقياس أثر كل قناة تسويقية." data-fr="Découvrez la stratégie digitale qui aide NÉRÉA à toucher son public, créer une relation durable et mesurer chaque canal marketing.">تعرف على الاستراتيجية الرقمية التي تساعد NÉRÉA على الوصول إلى جمهورها، وصناعة علاقة مستمرة معه، وقياس أثر كل قناة تسويقية.</p><a class="gold-button" href="marketing.html" data-ar="استكشف التسويق الرقمي" data-fr="Explorer le marketing digital">استكشف التسويق الرقمي <span>←</span></a></section>
+</main><footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">N</span><span>NÉRÉA <small>PARFUMS</small></span></a><p data-ar="مشروع جامعي تطبيقي في التسويق الرقمي — علامة افتراضية." data-fr="Projet universitaire pratique en marketing digital — marque fictive.">مشروع جامعي تطبيقي في التسويق الرقمي — علامة افتراضية.</p><span>© <span id="year"></span> NÉRÉA PARFUMS</span></footer>
+</body></html>
